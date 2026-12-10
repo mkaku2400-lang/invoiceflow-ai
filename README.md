@@ -8,6 +8,9 @@ Approval rules depend on the amount. Approved bills export to QuickBooks or Xero
 
 > Portfolio demo by Khan Automation. All companies, invoices, POs and amounts are fictional.
 
+**Live demo:** https://invoiceflow-ai-vtt6.onrender.com (free hosting: the first visit after a quiet period can take
+about a minute to wake up). Please upload only sample or fictional invoices.
+
 ![Review screen: every value shows where it was read and how sure the system is](assets/02_review_fields.png)
 
 | Three-way match | Near-duplicate caught | Two-level approval |
