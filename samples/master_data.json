@@ -1,0 +1,407 @@
+{
+  "vendors": [
+    {
+      "key": "northfield",
+      "name": "Northfield Office Supply LLC",
+      "email": "billing@northfield.example.com",
+      "category": "Office Supplies",
+      "account_code": "461"
+    },
+    {
+      "key": "kestrel",
+      "name": "Kestrel Packaging Co.",
+      "email": "ar@kestrel.example.com",
+      "category": "Packaging Materials",
+      "account_code": "310"
+    },
+    {
+      "key": "ironleaf",
+      "name": "Ironleaf Industrial Parts",
+      "email": "invoices@ironleaf.example.com",
+      "category": "Repairs and Maintenance",
+      "account_code": "473"
+    },
+    {
+      "key": "brightwave",
+      "name": "Brightwave IT Services",
+      "email": "accounts@brightwave.example.com",
+      "category": "IT Services",
+      "account_code": "485"
+    },
+    {
+      "key": "silverbirch",
+      "name": "Silverbirch Cleaning Services",
+      "email": "billing@silverbirch.example.com",
+      "category": "Cleaning",
+      "account_code": "445"
+    },
+    {
+      "key": "cedarsage",
+      "name": "Cedar & Sage Catering",
+      "email": "hello@cedarsage.example.com",
+      "category": "Meals and Entertainment",
+      "account_code": "420"
+    },
+    {
+      "key": "granitefield",
+      "name": "Granitefield Electrical",
+      "email": "ar@granitefield.example.com",
+      "category": "Building Improvements",
+      "account_code": "720"
+    },
+    {
+      "key": "orchard",
+      "name": "Orchard Lane Bakery Supply",
+      "email": "orders@orchardlane.example.com",
+      "category": "Cost of Goods Sold",
+      "account_code": "300"
+    }
+  ],
+  "purchase_orders": [
+    {
+      "po_number": "PO-5001",
+      "vendor": "Northfield Office Supply LLC",
+      "date": "2026-11-12",
+      "lines": [
+        {
+          "sku": "CP-A4-5",
+          "description": "Copy paper A4, box of 5 reams",
+          "qty": 10,
+          "unit_price": "42.50"
+        },
+        {
+          "sku": "TN-BLK",
+          "description": "Toner cartridge, black",
+          "qty": 4,
+          "unit_price": "68.75"
+        },
+        {
+          "sku": "DO-06",
+          "description": "Desk organizer, mesh",
+          "qty": 6,
+          "unit_price": "12.50"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-5002",
+      "vendor": "Kestrel Packaging Co.",
+      "date": "2026-11-05",
+      "lines": [
+        {
+          "sku": "",
+          "description": "Corrugated boxes 18x12x10",
+          "qty": 500,
+          "unit_price": "1.85"
+        },
+        {
+          "sku": "",
+          "description": "Stretch film roll 18in",
+          "qty": 40,
+          "unit_price": "24.90"
+        },
+        {
+          "sku": "",
+          "description": "Packing tape, 6-pack",
+          "qty": 120,
+          "unit_price": "9.75"
+        },
+        {
+          "sku": "",
+          "description": "Void fill paper roll",
+          "qty": 30,
+          "unit_price": "31.20"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-5003",
+      "vendor": "Ironleaf Industrial Parts",
+      "date": "2026-11-14",
+      "lines": [
+        {
+          "sku": "HB-M10",
+          "description": "Hex bolts M10, box of 100",
+          "qty": 200,
+          "unit_price": "12.00"
+        },
+        {
+          "sku": "LW-M10",
+          "description": "Lock washers M10, box of 100",
+          "qty": 200,
+          "unit_price": "3.40"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-5004",
+      "vendor": "Granitefield Electrical",
+      "date": "2026-10-30",
+      "lines": [
+        {
+          "sku": "PNL-200",
+          "description": "Panel upgrade 200A, labor and materials",
+          "qty": 1,
+          "unit_price": "12400.00"
+        },
+        {
+          "sku": "LED-HB",
+          "description": "LED high-bay fixture",
+          "qty": 40,
+          "unit_price": "145.00"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-5005",
+      "vendor": "Orchard Lane Bakery Supply",
+      "date": "2026-11-25",
+      "lines": [
+        {
+          "sku": "",
+          "description": "Flour, 25 kg bag",
+          "qty": 20,
+          "unit_price": "21.40"
+        },
+        {
+          "sku": "",
+          "description": "Butter block, 1 kg",
+          "qty": 60,
+          "unit_price": "7.85"
+        },
+        {
+          "sku": "",
+          "description": "Vanilla extract, 1 L",
+          "qty": 4,
+          "unit_price": "39.00"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-5006",
+      "vendor": "Kestrel Packaging Co.",
+      "date": "2026-11-27",
+      "lines": [
+        {
+          "sku": "CB-181210",
+          "description": "Corrugated boxes 18x12x10",
+          "qty": 300,
+          "unit_price": "1.85"
+        },
+        {
+          "sku": "PT-6",
+          "description": "Packing tape, 6-pack",
+          "qty": 50,
+          "unit_price": "9.75"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-5007",
+      "vendor": "Northfield Office Supply LLC",
+      "date": "2026-11-29",
+      "lines": [
+        {
+          "sku": "",
+          "description": "Whiteboard markers, 12-pack",
+          "qty": 15,
+          "unit_price": "14.20"
+        },
+        {
+          "sku": "",
+          "description": "Notebook A5, ruled",
+          "qty": 100,
+          "unit_price": "2.35"
+        }
+      ]
+    },
+    {
+      "po_number": "PO-5008",
+      "vendor": "Granitefield Electrical",
+      "date": "2026-12-01",
+      "lines": [
+        {
+          "sku": "CND-34",
+          "description": "EMT conduit 3/4in, 10 ft",
+          "qty": 120,
+          "unit_price": "8.90"
+        },
+        {
+          "sku": "BRK-20",
+          "description": "Circuit breaker 20A",
+          "qty": 36,
+          "unit_price": "24.50"
+        },
+        {
+          "sku": "WR-12",
+          "description": "Copper wire 12 AWG, 500 ft",
+          "qty": 3,
+          "unit_price": "189.00"
+        }
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "receipt_number": "GR-7001",
+      "po_number": "PO-5001",
+      "date": "2026-11-19",
+      "lines": [
+        {
+          "sku": "CP-A4-5",
+          "description": "Copy paper A4, box of 5 reams",
+          "qty_received": 10
+        },
+        {
+          "sku": "TN-BLK",
+          "description": "Toner cartridge, black",
+          "qty_received": 4
+        },
+        {
+          "sku": "DO-06",
+          "description": "Desk organizer, mesh",
+          "qty_received": 6
+        }
+      ]
+    },
+    {
+      "receipt_number": "GR-7002",
+      "po_number": "PO-5002",
+      "date": "2026-11-17",
+      "lines": [
+        {
+          "sku": "",
+          "description": "Corrugated boxes 18x12x10",
+          "qty_received": 500
+        },
+        {
+          "sku": "",
+          "description": "Stretch film roll 18in",
+          "qty_received": 40
+        },
+        {
+          "sku": "",
+          "description": "Packing tape, 6-pack",
+          "qty_received": 120
+        },
+        {
+          "sku": "",
+          "description": "Void fill paper roll",
+          "qty_received": 30
+        }
+      ]
+    },
+    {
+      "receipt_number": "GR-7003",
+      "po_number": "PO-5003",
+      "date": "2026-11-22",
+      "lines": [
+        {
+          "sku": "HB-M10",
+          "description": "Hex bolts M10, box of 100",
+          "qty_received": 180
+        },
+        {
+          "sku": "LW-M10",
+          "description": "Lock washers M10, box of 100",
+          "qty_received": 200
+        }
+      ]
+    },
+    {
+      "receipt_number": "GR-7004",
+      "po_number": "PO-5004",
+      "date": "2026-11-27",
+      "lines": [
+        {
+          "sku": "PNL-200",
+          "description": "Panel upgrade 200A, labor and materials",
+          "qty_received": 1
+        },
+        {
+          "sku": "LED-HB",
+          "description": "LED high-bay fixture",
+          "qty_received": 40
+        }
+      ]
+    },
+    {
+      "receipt_number": "GR-7005",
+      "po_number": "PO-5005",
+      "date": "2026-12-01",
+      "lines": [
+        {
+          "sku": "",
+          "description": "Flour, 25 kg bag",
+          "qty_received": 20
+        },
+        {
+          "sku": "",
+          "description": "Butter block, 1 kg",
+          "qty_received": 60
+        },
+        {
+          "sku": "",
+          "description": "Vanilla extract, 1 L",
+          "qty_received": 4
+        }
+      ]
+    },
+    {
+      "receipt_number": "GR-7006",
+      "po_number": "PO-5006",
+      "date": "2026-12-03",
+      "lines": [
+        {
+          "sku": "CB-181210",
+          "description": "Corrugated boxes 18x12x10",
+          "qty_received": 300
+        },
+        {
+          "sku": "PT-6",
+          "description": "Packing tape, 6-pack",
+          "qty_received": 50
+        }
+      ]
+    },
+    {
+      "receipt_number": "GR-7007",
+      "po_number": "PO-5007",
+      "date": "2026-12-04",
+      "lines": [
+        {
+          "sku": "",
+          "description": "Whiteboard markers, 12-pack",
+          "qty_received": 15
+        },
+        {
+          "sku": "",
+          "description": "Notebook A5, ruled",
+          "qty_received": 100
+        }
+      ]
+    },
+    {
+      "receipt_number": "GR-7008",
+      "po_number": "PO-5008",
+      "date": "2026-12-07",
+      "lines": [
+        {
+          "sku": "CND-34",
+          "description": "EMT conduit 3/4in, 10 ft",
+          "qty_received": 120
+        },
+        {
+          "sku": "BRK-20",
+          "description": "Circuit breaker 20A",
+          "qty_received": 36
+        },
+        {
+          "sku": "WR-12",
+          "description": "Copper wire 12 AWG, 500 ft",
+          "qty_received": 3
+        }
+      ]
+    }
+  ]
+}

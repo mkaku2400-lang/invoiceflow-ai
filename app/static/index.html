@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InvoiceFlow AI</title>
+<meta name="description" content="AI invoice processing demo: extraction with confidence, validation, duplicate detection, three-way match and approvals.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b8cff'/%3E%3Cpath d='M10 8h9l5 5v11H10z' fill='white'/%3E%3Cpath d='M13 17l3 3 5-6' stroke='%235b8cff' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css?v=6">
+<script>try{const t=localStorage.getItem('if-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/">
+      <span class="logo"><svg viewBox="0 0 32 32"><path d="M10 7h9l5 5v13H10z" fill="currentColor" opacity=".95"/><path d="M13.5 17.5l2.6 2.6 4.6-5.4" stroke="var(--logo-ink)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span><b>InvoiceFlow</b> <em>AI</em></span>
+    </a>
+    <nav id="nav">
+      <a href="#/" data-route="dashboard"><i data-icon="grid"></i>Dashboard</a>
+      <a href="#/invoices" data-route="invoices"><i data-icon="file"></i>Invoices <span class="badge" id="nav-review"></span></a>
+      <a href="#/orders" data-route="orders"><i data-icon="box"></i>POs &amp; receipts</a>
+      <a href="#/integrations" data-route="integrations"><i data-icon="link"></i>Export &amp; sync</a>
+      <a href="#/audit" data-route="audit"><i data-icon="history"></i>Audit log</a>
+      <a href="#/settings" data-route="settings"><i data-icon="sliders"></i>Rules</a>
+    </nav>
+    <div class="side-note">
+      <b>Demo data only.</b> All companies and invoices are fictional. QuickBooks and Xero posting is a clearly labeled simulation.
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="menu-btn" aria-label="Menu"><i data-icon="menu"></i></button>
+      <div class="crumbs" id="crumbs">Dashboard</div>
+      <div class="top-actions">
+        <label class="role-pick" title="In the demo you can act as any role">
+          <span>Acting as</span>
+          <select id="role">
+            <option>AP Clerk</option><option>Manager</option><option>Finance Director</option>
+          </select>
+        </label>
+        <button class="btn ghost sm" id="reset-btn" title="Reload the fictional demo data"><i data-icon="refresh"></i><span class="hide-sm">Reset demo</span></button>
+        <button class="icon-btn" id="theme-btn" aria-label="Toggle theme"><i data-icon="sun"></i></button>
+      </div>
+    </header>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+<div class="toasts" id="toasts"></div>
+<div class="modal-wrap" id="modal" hidden><div class="modal" role="dialog" aria-modal="true"><div id="modal-body"></div></div></div>
+<script src="/static/app.js?v=6"></script>
+</body>
+</html>
