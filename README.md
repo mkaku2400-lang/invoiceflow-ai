@@ -27,13 +27,13 @@ Demo video (79 s): `demo_recording/demo_invoiceflow.mp4` in the portfolio folder
 | Fields | Vendor, invoice no., dates, PO no., currency, subtotal, tax rate, tax, shipping, total, line items (SKU, description, qty, unit price, amount). |
 | Confidence | Every value has a score and a source box on the page. Below the threshold (default 80%) the value must be confirmed by a person. |
 | Honest gaps | A missing field stays empty with a note. Ambiguous dates like `12/03/2026` are flagged with both readings. OCR words it is unsure about are named. |
-| Validation | qty Ã— price = amount on every line, lines = subtotal, tax = rate Ã— subtotal, subtotal + tax + shipping âˆ’ discount = total, due date after invoice date. All money math in `Decimal`. |
+| Validation | qty × price = amount on every line, lines = subtotal, tax = rate × subtotal, subtotal + tax + shipping − discount = total, due date after invoice date. All money math in `Decimal`. |
 | Duplicates | Same file, same vendor + number, number equal after removing dashes and leading zeros (`SC-0042` = `SC42`), same vendor + amount within 14 days. Each match says why. |
 | Three-way match | Lines matched to the PO by SKU or description, price tolerance (default 2%), billed qty vs received qty and PO qty, vendor vs PO vendor, PO not found, goods not received. |
-| Approvals | â‰¤ $1,000 auto-approved only if PO matched and every check passed; up to $10,000 Manager; above that Manager then Finance Director. New vendors never auto-approve. Exceptions can be overridden only with a written reason. |
+| Approvals | ≤ $1,000 auto-approved only if PO matched and every check passed; up to $10,000 Manager; above that Manager then Finance Director. New vendors never auto-approve. Exceptions can be overridden only with a written reason. |
 | Export | QuickBooks Online bill import CSV, Xero bill import CSV, Excel report (invoices + line items). |
 | Accounting sync | **SIMULATION.** The QuickBooks Bill / Xero ACCPAY API payload is built, shown and logged. Nothing is sent. |
-| Audit log | Every upload, correction (old â†’ new value), approval, override, export and simulated post, with who and when. |
+| Audit log | Every upload, correction (old → new value), approval, override, export and simulated post, with who and when. |
 | Dashboard | Pipeline by status, spend by vendor, upcoming payments by due date, dark / light theme, works on mobile. |
 
 ## What is simulated or limited (please read)
@@ -84,7 +84,7 @@ python -m pytest -q          # 36 tests: money parsing and rounding, every check
 | 01 Northfield NOS-1001 | Clean, matched, under $1,000: auto-approved, then posted to QuickBooks (simulation) |
 | 02 Kestrel KP-2207 | Clean, approved by Manager |
 | 03 Ironleaf IIP-88120 | Three-way mismatch: price +6.25% over PO, billed 200 but 180 received |
-| 04 Brightwave BW-3301 | Line math error: 3 Ã— 450.00 printed as 1,530.00 |
+| 04 Brightwave BW-3301 | Line math error: 3 × 450.00 printed as 1,530.00 |
 | 05 Northfield NOS-1001 (resent) | Exact duplicate of 01 |
 | 06 / 07 Silverbirch SC-0042 / SC42 | Near duplicate: same number once punctuation is removed, same amount, 3 days apart |
 | 08 Cedar & Sage CS-771 | Tax overcharge: 8% of 1,200.00 is 96.00, invoice says 106.00 |
